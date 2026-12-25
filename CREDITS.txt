@@ -1,0 +1,36 @@
+Models, textures and effects from Fab (title - author - licence - link).
+CC-BY models were resized and some recoloured (https://creativecommons.org/licenses/by/4.0/).
+Made with Unreal Engine. Sounds were made for this game.
+
+Amonit - Amonite fossil - matousekfoto - CC-BY - https://www.fab.com/listings/e4b8ef6e-949b-4c6e-97e4-ba32af5af837
+Animal Skull - Quixel Megascans - UEFN - Reference only/Personal/Professional - https://www.fab.com/listings/9d015984-3816-4289-b4c2-3680892a4aaf
+Bigleaf Hydrangea - Quixel Megascans - Personal/Professional - https://www.fab.com/listings/b8220edc-bf7f-4ab4-8618-3ae8209ac433
+CC0 - Gold Coin Blank - plaggy - CC-BY - https://www.fab.com/listings/a414ee47-491f-4af2-9470-44db4094b6a0
+CC0 - Tin Can 4 - plaggy - CC-BY - https://www.fab.com/listings/1c48fe17-c871-449b-b17b-beb3f1deaf49
+Clay Pot - Quixel Megascans - UEFN - Reference only/Personal/Professional - https://www.fab.com/listings/bbc08e5e-6b9e-4d48-9f5c-f07eba480694
+Crown King - HSTStudio - Personal/Professional - https://www.fab.com/listings/7e06a2d1-411e-4219-87ed-10fed222d0a2
+Diamond - Karolina Renkiewicz - Personal/Professional - https://www.fab.com/listings/ed7a6a47-4a57-4e04-a4bc-fb0f4003f685
+Dynamite Low-poly PBR Free - Max3d - Personal/Professional - https://www.fab.com/listings/eb27bfb4-0c42-4e03-b31d-95f824f71a42
+Eroded Sandstone Cliff - Quixel Megascans - Personal/Professional - https://www.fab.com/listings/7fd02ac5-ba9e-41e6-8735-56ae80206e20
+Field Poppy - Quixel Megascans - Personal/Professional - https://www.fab.com/listings/66cb2706-bc30-4f26-92ec-cad48723bd4a
+Grass Clumps - Quixel Megascans - Personal/Professional - https://www.fab.com/listings/d22b2fc3-9389-4d39-894c-5369a7e49ddf
+Hard Clay Ground - Quixel Megascans - Personal/Professional - https://www.fab.com/listings/dc1f3068-adf6-4358-a4f5-f280cc7aaa90
+Icelandic Cracked Rock - Quixel Megascans - Personal/Professional - https://www.fab.com/listings/543449d8-73da-4c7f-becf-abaf10d97495
+Icelandic Lava Rock - Quixel Megascans - Personal/Professional - https://www.fab.com/listings/d626b0c4-4eeb-4026-aa99-421976c6de73
+Medieval Food Stall - SpatialNeglect - CC-BY - https://www.fab.com/listings/9f133e9d-a585-49c3-9dff-be7070a1e186
+Old Lantern - Sousinho Games - Personal/Professional - https://www.fab.com/listings/17f4af61-5f14-45cf-a33c-3dc810997a21
+Old Pickaxe - Quixel Megascans - Personal/Professional - https://www.fab.com/listings/778fb55f-f69d-45e6-83a7-a32b523e7a39
+Power Drill - Phoneme Props - CC-BY - https://www.fab.com/listings/11fe2392-4289-4646-bb44-d35288afe5b5
+Realistic Fire & Explosion VFX Vol.1 - FREE Starter Pack - DeepBlues - Personal/Professional - https://www.fab.com/listings/2adf4e4e-5f1d-4543-9e8c-192fe3c9a8ed
+Rock Cliff - Quixel Megascans - Personal/Professional - https://www.fab.com/listings/22762313-071f-4017-a721-b29c5a2f1a87
+Rock Sandstone - Quixel Megascans - Personal/Professional - https://www.fab.com/listings/66f241e5-43fa-47c0-a475-07b2d1391f7e
+Rusty Shovel - Quixel Megascans - Personal/Professional - https://www.fab.com/listings/85bfeb99-4fb4-4574-b195-ddf29efcd040
+Shrubs - Free Bushes & Small Trees for UE5 (Game-Ready, LODs) - VitChalany - Personal/Professional - https://www.fab.com/listings/54a69b66-b115-4b08-a857-7ebd39aec38f
+Small Beach Rock - Quixel Megascans - Personal/Professional - https://www.fab.com/listings/b98d423e-5a23-4e2d-bf47-610518d4a9c8
+Soil - Quixel Megascans - Personal/Professional - https://www.fab.com/listings/cacb0763-0cc1-40e0-9f4b-2d3767e8027b
+Uncut Grass - Quixel Megascans - Personal/Professional - https://www.fab.com/listings/1b93f569-aa1d-4f06-8452-03216dfbc1a1
+Vintage Wooden Treasure Chest - dimension Dazzle - CC-BY - https://www.fab.com/listings/83aff177-a1d7-4ac6-8ecb-aeec05f27b1a
+Wild Grass - Quixel Megascans - Personal/Professional - https://www.fab.com/listings/50d9a417-73ed-4132-9421-6be3d4f7432e
+Wooden Fence realistic old dirty garden Game Ready - Gvozdy - Personal/Professional - https://www.fab.com/listings/e68e5460-3518-44e7-ad9b-5a8f4ebbd500
+Wooden Wheelbarrow - Quixel Megascans - Personal/Professional - https://www.fab.com/listings/8f945fbe-00e4-4fc3-b363-81cdc4ad1653
+Mannequin character and animations - Epic Games - Unreal Engine content (UE EULA)

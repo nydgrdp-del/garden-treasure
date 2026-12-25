@@ -4,9 +4,9 @@
 
 ![كنز الحديقة](preview.png)
 
-**[نزّل اللعبة](https://github.com/nydgrdp-del/garden-treasure/releases/download/game/GardenClient.exe)** (ويندوز 10 أو 11)
+**[نزّل اللعبة](https://github.com/nydgrdp-del/garden-client/releases/latest/download/GardenTreasureSetup.exe)** (ويندوز 10 أو 11)
 
-1. شغّل `GardenClient.exe` واضغط «نزّل اللعبة».
+1. شغّل الملف اللي نزل واضغط «نزّل اللعبة».
 2. افتح ستيم وسجّل دخولك، حتى تكدر تدخل الغرف.
 3. اضغط «العب»، واكتب رمز الغرفة اللي انطاك ياه صديقك.
 
